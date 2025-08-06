@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="main-screen" id="gameScreen">
+    <h1>Tic Tac Toe</h1>
+    <div class="game-container" id="gameBoard"></div>
+    <div class="status" id="status"></div>
+    <button class="btn" onclick="startGame()">Restart</button>
+  </div>
+
+  <div class="result-screen" id="resultScreen">
+    <h2 id="resultMessage"></h2>
+    <button class="btn" onclick="goToGame()">New Game</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
